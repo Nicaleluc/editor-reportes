@@ -1,0 +1,5 @@
+# Normalizacion de finales de linea
+* text=auto
+*.html text eol=lf
+*.md   text eol=lf
+*.json text eol=lf

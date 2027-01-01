@@ -1,0 +1,19 @@
+# Distribucion de terceros (no versionada): binarios del disenador de reportes.
+# No es codigo propio y pesa ~33 MB: se descarga aparte, no se versiona.
+Editor Reportes V3.0.0.19107/
+
+# Empaquetados y binarios
+*.rar
+*.zip
+*.7z
+*.exe
+*.dll
+*.pdb
+
+# Generales
+*.log
+*.swp
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
